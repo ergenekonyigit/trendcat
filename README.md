@@ -1,6 +1,6 @@
 [![Netlify Status](https://api.netlify.com/api/v1/badges/d934dd81-519b-42eb-a7d1-a97f9941bdbe/deploy-status)](https://app.netlify.com/sites/trendcat/deploys)
-[![Chrome Web Store](https://img.shields.io/chrome-web-store/v/efpdjmbhdeindmfegilaloknlpfloefd?logo=google+chrome)](https://chrome.google.com/webstore/detail/trendcat/efpdjmbhdeindmfegilaloknlpfloefd)
-[![Chrome Web Store Rating](https://img.shields.io/chrome-web-store/rating/efpdjmbhdeindmfegilaloknlpfloefd)](https://chrome.google.com/webstore/detail/trendcat/efpdjmbhdeindmfegilaloknlpfloefd)
+[![Chrome Web Store](https://img.shields.io/chrome-web-store/v/efpdjmbhdeindmfegilaloknlpfloefd?logo=google+chrome)](https://chromewebstore.google.com/detail/trendcat/efpdjmbhdeindmfegilaloknlpfloefd)
+[![Chrome Web Store Rating](https://img.shields.io/chrome-web-store/rating/efpdjmbhdeindmfegilaloknlpfloefd)](https://chromewebstore.google.com/detail/trendcat/efpdjmbhdeindmfegilaloknlpfloefd)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Discord](https://img.shields.io/badge/Discord-Zovo-blueviolet.svg?logo=discord)](https://discord.gg/zovo)
 [![Website](https://img.shields.io/badge/Website-zovo.one-blue)](https://zovo.one)
@@ -11,7 +11,7 @@
 
 ## Install
 
-- [Chrome Web Store](https://chrome.google.com/webstore/detail/trendcat/efpdjmbhdeindmfegilaloknlpfloefd)
+- [Chrome Web Store](https://chromewebstore.google.com/detail/trendcat/efpdjmbhdeindmfegilaloknlpfloefd)
 - [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/trendcat/)
 
 ## Features
@@ -101,9 +101,9 @@ lein package
 
 ### Zovo Chrome Extensions
 
-- [Zovo Tab Manager](https://chrome.google.com/webstore/detail/zovo-tab-manager) - Manage tabs efficiently
-- [Zovo Focus](https://chrome.google.com/webstore/detail/zovo-focus) - Block distractions
-- [Zovo Permissions Scanner](https://chrome.google.com/webstore/detail/zovo-permissions-scanner) - Check extension privacy grades
+- [Zovo Tab Manager](https://chromewebstore.google.com/detail/zovo-tab-manager) - Manage tabs efficiently
+- [Zovo Focus](https://chromewebstore.google.com/detail/zovo-focus) - Block distractions
+- [Zovo Permissions Scanner](https://chromewebstore.google.com/detail/zovo-permissions-scanner) - Check extension privacy grades
 
 Visit [zovo.one](https://zovo.one) for more information.
 
