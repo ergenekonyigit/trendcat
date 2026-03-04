@@ -5,7 +5,7 @@
 ### A new tab extension for Github and HackerNews with Reagent
 
 ## Install
-- [Chrome Web Store](https://chrome.google.com/webstore/detail/trendcat/efpdjmbhdeindmfegilaloknlpfloefd)
+- [Chrome Web Store](https://chromewebstore.google.com/detail/trendcat/efpdjmbhdeindmfegilaloknlpfloefd)
 - [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/trendcat/)
 
 
