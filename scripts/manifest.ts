@@ -5,7 +5,7 @@ export const ExtensionTarget = Schema.Literals(["chrome", "firefox"])
 
 export type ExtensionTarget = typeof ExtensionTarget.Type
 
-export const defaultFirefoxAddonId = "trendcat@ergenekonyigit.com"
+export const defaultFirefoxAddonId = "{88eaca61-9e50-41d8-97a5-2fb1fb0f174e}"
 
 export const leastPrivilegeHostPermissions = [
   "https://github.com/trending*",
