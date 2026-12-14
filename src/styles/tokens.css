@@ -1,0 +1,157 @@
+:root {
+  /* Primitive neutral ramp (near-achromatic Swiss stone, L 0.985 -> 0.145) */
+  --tc-white: oklch(1 0 0);
+  --tc-neutral-50: oklch(0.986 0.001 260);
+  --tc-neutral-100: oklch(0.968 0.002 260);
+  --tc-neutral-200: oklch(0.928 0.003 260);
+  --tc-neutral-250: oklch(0.892 0.004 260);
+  --tc-neutral-300: oklch(0.842 0.003 260);
+  --tc-neutral-400: oklch(0.69 0.004 260);
+  --tc-neutral-450: oklch(0.58 0.005 260);
+  --tc-neutral-500: oklch(0.51 0.004 260);
+  --tc-neutral-550: oklch(0.56 0.004 260);
+  --tc-neutral-600: oklch(0.42 0.004 260);
+  --tc-neutral-700: oklch(0.32 0.004 260);
+  --tc-neutral-800: oklch(0.265 0.004 260);
+  --tc-neutral-850: oklch(0.235 0.003 260);
+  --tc-neutral-900: oklch(0.195 0.003 260);
+  --tc-neutral-920: oklch(0.165 0.002 260);
+  --tc-neutral-950: oklch(0.145 0.002 260);
+
+  /* Primitive accent & status hues (>= 15deg hue separation) */
+  --tc-crimson-100: oklch(0.935 0.025 13);
+  --tc-crimson-400: oklch(0.69 0.165 13);
+  --tc-crimson-600: oklch(0.545 0.21 13);
+  --tc-crimson-900: oklch(0.28 0.06 13);
+
+  --tc-orange-400: oklch(0.75 0.14 48);
+  --tc-orange-600: oklch(0.54 0.145 48);
+
+  --tc-red-100: oklch(0.95 0.018 29);
+  --tc-red-300: oklch(0.78 0.115 29);
+  --tc-red-400: oklch(0.74 0.09 29);
+  --tc-red-700: oklch(0.48 0.155 29);
+  --tc-red-800: oklch(0.44 0.11 29);
+  --tc-red-900: oklch(0.24 0.055 29);
+
+  /* Primitive edge, backdrop & surface shadow stacks */
+  --tc-black-10: oklch(0 0 0 / 0.1);
+  --tc-white-10: oklch(1 0 0 / 0.1);
+  --tc-scrim-light: oklch(0.15 0.004 260 / 0.36);
+  --tc-scrim-dark: oklch(0.05 0.002 260 / 0.64);
+
+  --tc-shadow-surface-light:
+    0px 0px 0px 1px oklch(0 0 0 / 0.06),
+    0px 1px 2px -1px oklch(0 0 0 / 0.06),
+    0px 2px 4px 0px oklch(0 0 0 / 0.04);
+  --tc-shadow-surface-dark: 0px 0px 0px 1px oklch(1 0 0 / 0.08);
+
+  --tc-shadow-control-light:
+    0px 0px 0px 1px oklch(0 0 0 / 0.07),
+    0px 1px 2px 0px oklch(0 0 0 / 0.05);
+  --tc-shadow-control-dark:
+    0px 0px 0px 1px oklch(1 0 0 / 0.11),
+    0px 1px 2px 0px oklch(0 0 0 / 0.25);
+
+  --tc-shadow-dialog-light:
+    0px 0px 0px 1px oklch(0 0 0 / 0.07),
+    0px 12px 32px -4px oklch(0.15 0.004 260 / 0.14),
+    0px 2px 6px 0px oklch(0.15 0.004 260 / 0.06);
+  --tc-shadow-dialog-dark:
+    0px 0px 0px 1px oklch(1 0 0 / 0.11),
+    0px 20px 44px -4px oklch(0 0 0 / 0.55);
+
+  /* Typography */
+  --tc-font-sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --tc-font-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+
+  /* Concentric radii scale (outer = inner + 3px track padding) */
+  --tc-radius-xs: 6px;
+  --tc-radius-sm: 8px;
+  --tc-radius-track: 9px;
+  --tc-radius-card: 12px;
+  --tc-radius-dialog: 16px;
+  --tc-radius-pill: 999px;
+
+  /* Fixed z-index scale */
+  --tc-z-backdrop: 40;
+  --tc-z-dialog: 50;
+  --tc-z-skip: 100;
+
+  /* Motion */
+  --tc-ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --tc-duration-feedback: 150ms;
+  --tc-duration-enter: 200ms;
+  --tc-duration-exit: 150ms;
+
+  /* Semantic tokens: light theme */
+  --tc-bg-canvas: var(--tc-neutral-100);
+  --tc-bg-surface: var(--tc-white);
+  --tc-bg-surface-hover: var(--tc-neutral-50);
+  --tc-bg-track: var(--tc-neutral-200);
+  --tc-bg-control: var(--tc-neutral-50);
+  --tc-bg-control-hover: var(--tc-neutral-250);
+  --tc-bg-badge: var(--tc-neutral-100);
+  --tc-bg-skeleton: var(--tc-neutral-200);
+  --tc-bg-backdrop: var(--tc-scrim-light);
+  --tc-bg-selection: var(--tc-crimson-100);
+
+  --tc-border-subtle: var(--tc-neutral-200);
+  --tc-border-control: var(--tc-neutral-450);
+
+  --tc-text-primary: var(--tc-neutral-900);
+  --tc-text-secondary: var(--tc-neutral-600);
+  --tc-text-muted: var(--tc-neutral-500);
+  --tc-text-selection: var(--tc-neutral-900);
+
+  --tc-accent-brand: var(--tc-crimson-600);
+  --tc-accent-hn: var(--tc-orange-600);
+  --tc-focus-ring: var(--tc-neutral-900);
+
+  --tc-status-error-bg: var(--tc-red-100);
+  --tc-status-error-text: var(--tc-red-700);
+  --tc-status-error-border: var(--tc-red-400);
+
+  --tc-img-outline: var(--tc-black-10);
+  --tc-shadow-surface: var(--tc-shadow-surface-light);
+  --tc-shadow-control: var(--tc-shadow-control-light);
+  --tc-shadow-dialog: var(--tc-shadow-dialog-light);
+
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --tc-bg-canvas: var(--tc-neutral-950);
+  --tc-bg-surface: var(--tc-neutral-900);
+  --tc-bg-surface-hover: var(--tc-neutral-850);
+  --tc-bg-track: var(--tc-neutral-920);
+  --tc-bg-control: var(--tc-neutral-800);
+  --tc-bg-control-hover: var(--tc-neutral-700);
+  --tc-bg-badge: var(--tc-neutral-800);
+  --tc-bg-skeleton: var(--tc-neutral-800);
+  --tc-bg-backdrop: var(--tc-scrim-dark);
+  --tc-bg-selection: var(--tc-crimson-900);
+
+  --tc-border-subtle: var(--tc-neutral-850);
+  --tc-border-control: var(--tc-neutral-550);
+
+  --tc-text-primary: var(--tc-neutral-50);
+  --tc-text-secondary: var(--tc-neutral-300);
+  --tc-text-muted: var(--tc-neutral-400);
+  --tc-text-selection: var(--tc-neutral-50);
+
+  --tc-accent-brand: var(--tc-crimson-400);
+  --tc-accent-hn: var(--tc-orange-400);
+  --tc-focus-ring: var(--tc-neutral-100);
+
+  --tc-status-error-bg: var(--tc-red-900);
+  --tc-status-error-text: var(--tc-red-300);
+  --tc-status-error-border: var(--tc-red-800);
+
+  --tc-img-outline: var(--tc-white-10);
+  --tc-shadow-surface: var(--tc-shadow-surface-dark);
+  --tc-shadow-control: var(--tc-shadow-control-dark);
+  --tc-shadow-dialog: var(--tc-shadow-dialog-dark);
+
+  color-scheme: dark;
+}

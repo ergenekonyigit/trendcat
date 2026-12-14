@@ -1,0 +1,211 @@
+{
+  "rules": [
+    {
+      "rule": "eslint/no-nested-ternary",
+      "trait": "avoid-nested-ternaries",
+      "severity": "error",
+      "covers": "all",
+      "checks": "A ternary inside another ternary."
+    },
+    {
+      "rule": "eslint/no-restricted-properties",
+      "trait": "read-time-and-randomness-through-effect",
+      "severity": "error",
+      "covers": "part",
+      "checks": "`Date.now`, `Math.random`, `crypto.randomUUID`, `crypto.getRandomValues` and `crypto.randomBytes`.",
+      "options": [
+        {
+          "object": "Date",
+          "property": "now"
+        },
+        {
+          "object": "Math",
+          "property": "random"
+        },
+        {
+          "object": "crypto",
+          "property": "randomUUID"
+        },
+        {
+          "object": "crypto",
+          "property": "getRandomValues"
+        },
+        {
+          "object": "crypto",
+          "property": "randomBytes"
+        }
+      ]
+    },
+    {
+      "rule": "effecttsgo/global-date",
+      "trait": "read-time-and-randomness-through-effect",
+      "severity": "error",
+      "covers": "part",
+      "checks": "`new Date()` and `Date.now()` outside an Effect."
+    },
+    {
+      "rule": "effecttsgo/global-date-in-effect",
+      "trait": "read-time-and-randomness-through-effect",
+      "severity": "error",
+      "covers": "part",
+      "checks": "`new Date()` and `Date.now()` inside an Effect."
+    },
+    {
+      "rule": "effecttsgo/global-random",
+      "trait": "read-time-and-randomness-through-effect",
+      "severity": "error",
+      "covers": "part",
+      "checks": "`Math.random()` outside an Effect."
+    },
+    {
+      "rule": "effecttsgo/global-random-in-effect",
+      "trait": "read-time-and-randomness-through-effect",
+      "severity": "error",
+      "covers": "part",
+      "checks": "`Math.random()` inside an Effect."
+    },
+    {
+      "rule": "effecttsgo/crypto-random-uuid",
+      "trait": "read-time-and-randomness-through-effect",
+      "severity": "error",
+      "covers": "part",
+      "checks": "`crypto.randomUUID()` outside an Effect."
+    },
+    {
+      "rule": "effecttsgo/crypto-random-uuid-in-effect",
+      "trait": "read-time-and-randomness-through-effect",
+      "severity": "error",
+      "covers": "part",
+      "checks": "`crypto.randomUUID()` inside an Effect."
+    },
+    {
+      "rule": "effecttsgo/yield-in-call-argument",
+      "trait": "sequence-effects-with-gen",
+      "severity": "error",
+      "covers": "part",
+      "checks": "A `yield*` inside a call's argument list."
+    },
+    {
+      "rule": "effecttsgo/missed-pipeable-opportunity",
+      "trait": "choose-pipes-by-step-count",
+      "severity": "off",
+      "covers": "part",
+      "checks": "Two or more nested calls that could be one pipe.",
+      "reason": "It counts constructors such as `Effect.sleep(...)` and single steps as pipe opportunities, so following it writes the one-step pipes the trait forbids."
+    },
+    {
+      "rule": "effecttsgo/prefer-effect-array",
+      "trait": "prefer-effect-array-helpers",
+      "severity": "warn",
+      "covers": "part",
+      "checks": "Native array methods that Effect's `Array` module has."
+    },
+    {
+      "rule": "effect/dispatch-unions-exhaustively",
+      "trait": "dispatch-unions-exhaustively",
+      "severity": "error",
+      "covers": "part",
+      "checks": "Every `switch` statement."
+    },
+    {
+      "rule": "effect/keep-effect-import-names",
+      "trait": "keep-effect-import-names",
+      "severity": "error",
+      "covers": "part",
+      "checks": "Aliased imports of Effect modules named like a global, and an unqualified native global used as a value in a file that imports Effect's module of that name."
+    },
+    {
+      "rule": "effect/prefer-effect-array-helpers",
+      "trait": "prefer-effect-array-helpers",
+      "severity": "error",
+      "covers": "part",
+      "checks": "Emptiness tests written with `.length`."
+    },
+    {
+      "rule": "effect/separate-yields-from-the-return",
+      "trait": "separate-yields-from-the-return",
+      "severity": "error",
+      "covers": "all",
+      "checks": "A generator's `return` with no blank line after its last `yield*` statement."
+    },
+    {
+      "rule": "effect/use-named-combinators",
+      "trait": "use-named-combinators",
+      "severity": "warn",
+      "covers": "part",
+      "checks": "`Option.match` that rebuilds `Option.toArray`, `getOrNull` or `getOrUndefined`; `Result.match` that rebuilds `Effect.fromResult`; `Object.fromEntries(Object.entries(\u2026))`."
+    },
+    {
+      "rule": "effect-ui/name-test-harnesses-by-kind",
+      "trait": "name-test-harnesses-by-kind",
+      "severity": "error",
+      "covers": "all",
+      "checks": "A yielded Story, Scene or Play bound to a name that isn't `story`, `scene` or `play`, or doesn't end in its kind."
+    },
+    {
+      "rule": "effect-ui/render-optional-children-with-and",
+      "trait": "render-optional-children-with-and",
+      "severity": "warn",
+      "covers": "part",
+      "checks": "A ternary with one empty branch passed to `.children(...)` or returned from a view or fragment."
+    },
+    {
+      "rule": "effect-ui/separate-update-handlers",
+      "trait": "separate-update-handlers",
+      "severity": "error",
+      "covers": "part",
+      "checks": "`update` handlers with no blank line between them."
+    },
+    {
+      "rule": "effect-ui/use-null-for-a-model-without-state",
+      "trait": "use-null-for-a-model-without-state",
+      "severity": "error",
+      "covers": "all",
+      "checks": "`model: Schema.Struct({})`."
+    }
+  ],
+  "exempt": [
+    {
+      "rule": "eslint/no-restricted-properties",
+      "files": [
+        "**/e2e/**"
+      ],
+      "reason": "Playwright specs and their helpers drive a browser from Node; they aren't Effect code."
+    },
+    {
+      "rule": "effecttsgo/global-date",
+      "files": [
+        "**/e2e/**"
+      ],
+      "reason": "Playwright specs and their helpers drive a browser from Node; they aren't Effect code."
+    },
+    {
+      "rule": "effecttsgo/global-random",
+      "files": [
+        "**/e2e/**"
+      ],
+      "reason": "Playwright specs and their helpers drive a browser from Node; they aren't Effect code."
+    },
+    {
+      "rule": "effecttsgo/crypto-random-uuid",
+      "files": [
+        "**/e2e/**"
+      ],
+      "reason": "Playwright specs and their helpers drive a browser from Node; they aren't Effect code."
+    },
+    {
+      "rule": "effecttsgo/prefer-effect-array",
+      "files": [
+        "**/e2e/**"
+      ],
+      "reason": "Playwright specs and their helpers drive a browser from Node, and their page callbacks run in the browser, where Effect isn't loaded; they aren't Effect code."
+    },
+    {
+      "rule": "effect/prefer-effect-array-helpers",
+      "files": [
+        "**/e2e/**"
+      ],
+      "reason": "Playwright specs and their helpers drive a browser from Node, and their page callbacks run in the browser, where Effect isn't loaded; they aren't Effect code."
+    }
+  ]
+}

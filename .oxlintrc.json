@@ -1,0 +1,61 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["oxc", "typescript", "unicorn", "import"],
+  "jsPlugins": ["./oxlint/effect.ts", "./oxlint/effect-ui.ts"],
+  "ignorePatterns": ["dist/**", "node_modules/**"],
+  "rules": {
+    "eslint/no-nested-ternary": "error",
+    "eslint/no-restricted-properties": [
+      "error",
+      { "object": "Date", "property": "now" },
+      { "object": "Math", "property": "random" },
+      { "object": "crypto", "property": "randomUUID" },
+      { "object": "crypto", "property": "getRandomValues" },
+      { "object": "crypto", "property": "randomBytes" }
+    ],
+    "effecttsgo/global-date": "error",
+    "effecttsgo/global-date-in-effect": "error",
+    "effecttsgo/global-random": "error",
+    "effecttsgo/global-random-in-effect": "error",
+    "effecttsgo/crypto-random-uuid": "error",
+    "effecttsgo/crypto-random-uuid-in-effect": "error",
+    "effecttsgo/yield-in-call-argument": "error",
+    "effecttsgo/missed-pipeable-opportunity": "off",
+    "effecttsgo/prefer-effect-array": "warn",
+    "effect/dispatch-unions-exhaustively": "error",
+    "effect/keep-effect-import-names": "error",
+    "effect/prefer-effect-array-helpers": "error",
+    "effect/separate-yields-from-the-return": "error",
+    "effect/use-named-combinators": "warn",
+    "effect-ui/name-test-harnesses-by-kind": "error",
+    "effect-ui/render-optional-children-with-and": "warn",
+    "effect-ui/separate-update-handlers": "error",
+    "effect-ui/use-null-for-a-model-without-state": "error"
+  },
+  "overrides": [
+    {
+      "files": ["oxlint/**", "vite.config.ts", "vitest.config.ts"],
+      "rules": {
+        "eslint/no-restricted-properties": "off",
+        "effecttsgo/global-date": "off",
+        "effecttsgo/global-date-in-effect": "off",
+        "effecttsgo/global-random": "off",
+        "effecttsgo/global-random-in-effect": "off",
+        "effecttsgo/crypto-random-uuid": "off",
+        "effecttsgo/crypto-random-uuid-in-effect": "off",
+        "effecttsgo/yield-in-call-argument": "off",
+        "effecttsgo/prefer-effect-array": "off",
+        "effect/dispatch-unions-exhaustively": "off",
+        "effect/keep-effect-import-names": "off",
+        "effect/prefer-effect-array-helpers": "off",
+        "effect/separate-yields-from-the-return": "off",
+        "effect/use-named-combinators": "off",
+        "effect-ui/name-test-harnesses-by-kind": "off",
+        "effect-ui/render-optional-children-with-and": "off",
+        "effect-ui/separate-update-handlers": "off",
+        "effect-ui/use-null-for-a-model-without-state": "off",
+        "typescript/no-floating-promises": "off"
+      }
+    }
+  ]
+}
