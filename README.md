@@ -43,11 +43,25 @@ pnpm build       # Production Vite bundle to dist/
 pnpm check       # Run all checks above in sequence
 ```
 
-### Load Unpacked Extension (Manifest V3)
+### Package & Load Extension (Manifest V3)
 
-1. Run `pnpm build` to generate `dist/`.
-2. In Chrome/Chromium, open `chrome://extensions`, enable **Developer mode**, click **Load unpacked**, and select the `dist/` directory.
-3. In Firefox, open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on**, and select `dist/manifest.json`.
+```bash
+pnpm package:extensions   # Builds dist/ and creates Chrome + Firefox ZIP archives in release/
+pnpm package:chrome       # Builds release/trendcat-v3.0.0-chrome.zip (Chrome, Edge, Brave)
+pnpm package:firefox      # Builds release/trendcat-v3.0.0-firefox.zip (Firefox Add-ons)
+```
+
+For an existing Firefox Add-ons listing that was originally auto-assigned a GUID under Manifest V2, pass its AMO Add-on ID when packaging:
+
+```bash
+FIREFOX_ADDON_ID="{your-existing-amo-guid}" pnpm package:firefox
+```
+
+To test unpacked in your browser:
+
+1. Run `pnpm package:extensions` (outputs `release/chrome/` and `release/firefox/`).
+2. In Chrome, Edge, or Brave, open `chrome://extensions`, enable **Developer mode**, click **Load unpacked**, and select `release/chrome/`.
+3. In Firefox, open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on**, and select `release/firefox/manifest.json`.
 
 ### Traits Setup
 

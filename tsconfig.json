@@ -17,6 +17,7 @@
   "include": [
     "src",
     "test",
+    "scripts",
     "oxlint",
     "traits.ts",
     "vite.config.ts",

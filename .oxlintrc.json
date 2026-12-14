@@ -2,7 +2,7 @@
   "$schema": "./node_modules/oxlint/configuration_schema.json",
   "plugins": ["oxc", "typescript", "unicorn", "import"],
   "jsPlugins": ["./oxlint/effect.ts", "./oxlint/effect-ui.ts"],
-  "ignorePatterns": ["dist/**", "node_modules/**"],
+  "ignorePatterns": ["dist/**", "release/**", "node_modules/**"],
   "rules": {
     "eslint/no-nested-ternary": "error",
     "eslint/no-restricted-properties": [

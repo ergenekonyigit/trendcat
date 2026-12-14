@@ -22,7 +22,10 @@
     "test:oxlint": "node --test \"oxlint/**/*.test.ts\"",
     "test:unit": "vitest run",
     "test": "pnpm test:oxlint && pnpm test:unit",
-    "check": "pnpm typecheck && pnpm lint && pnpm test && pnpm build"
+    "check": "pnpm typecheck && pnpm lint && pnpm test && pnpm build",
+    "package:chrome": "pnpm build && node scripts/package-extensions.ts chrome",
+    "package:firefox": "pnpm build && node scripts/package-extensions.ts firefox",
+    "package:extensions": "pnpm build && node scripts/package-extensions.ts all"
   },
   "dependencies": {
     "effect": "^4.2.1"
